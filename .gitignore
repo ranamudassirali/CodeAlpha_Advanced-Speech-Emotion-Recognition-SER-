@@ -1,0 +1,17 @@
+# Environments
+venv/
+
+# Datasets (Bade folders ko ignore karne ke liye)
+RAVDESS/
+audio_speech_actors_01-24/
+
+# Model Files (Agar 100MB se upar hain)
+*.h5
+
+# Temporary/Generated Files
+__pycache__/
+*.wav
+temp_audio_live.wav
+temp_audio.wav
+temp_recording.wav
+SER Gui.png
